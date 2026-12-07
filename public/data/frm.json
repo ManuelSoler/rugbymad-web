@@ -1,0 +1,285 @@
+{
+ "actualizado": "2026-12-07T17:54",
+ "temporada": "2026/2027",
+ "competicion": "3ª Regional · Grupo A",
+ "equipo": "MAD Boadilla - Rugby Alcorcón",
+ "fuente": "https://rugbymadrid.com/3a-regional-grupo-a/",
+ "clasificacion": [
+  {
+   "pos": 1,
+   "equipo": "Rugby Alcalá Rojo",
+   "j": 6,
+   "g": 5,
+   "e": 0,
+   "p": 1,
+   "tf": 259,
+   "tc": 85,
+   "dt": 174,
+   "bo": 5,
+   "bd": 1,
+   "puntos": 26,
+   "nuestro": false
+  },
+  {
+   "pos": 2,
+   "equipo": "Quijote - Gorilas",
+   "j": 5,
+   "g": 5,
+   "e": 0,
+   "p": 0,
+   "tf": 171,
+   "tc": 52,
+   "dt": 119,
+   "bo": 4,
+   "bd": 0,
+   "puntos": 24,
+   "nuestro": false
+  },
+  {
+   "pos": 3,
+   "equipo": "CAU Madrid",
+   "j": 5,
+   "g": 4,
+   "e": 0,
+   "p": 1,
+   "tf": 225,
+   "tc": 87,
+   "dt": 138,
+   "bo": 4,
+   "bd": 0,
+   "puntos": 20,
+   "nuestro": false
+  },
+  {
+   "pos": 4,
+   "equipo": "Silicius Alcobendas C",
+   "j": 6,
+   "g": 3,
+   "e": 0,
+   "p": 3,
+   "tf": 143,
+   "tc": 109,
+   "dt": 34,
+   "bo": 2,
+   "bd": 1,
+   "puntos": 15,
+   "nuestro": false
+  },
+  {
+   "pos": 5,
+   "equipo": "Real Canoe N.C.",
+   "j": 5,
+   "g": 3,
+   "e": 0,
+   "p": 2,
+   "tf": 221,
+   "tc": 110,
+   "dt": 111,
+   "bo": 1,
+   "bd": 0,
+   "puntos": 13,
+   "nuestro": false
+  },
+  {
+   "pos": 6,
+   "equipo": "Complutense Cisneros Sixto",
+   "j": 6,
+   "g": 2,
+   "e": 0,
+   "p": 4,
+   "tf": 130,
+   "tc": 178,
+   "dt": -48,
+   "bo": 3,
+   "bd": 1,
+   "puntos": 12,
+   "nuestro": false
+  },
+  {
+   "pos": 7,
+   "equipo": "MAD Boadilla - Rugby Alcorcón",
+   "j": 5,
+   "g": 1,
+   "e": 0,
+   "p": 4,
+   "tf": 95,
+   "tc": 156,
+   "dt": -61,
+   "bo": 2,
+   "bd": 1,
+   "puntos": 7,
+   "nuestro": true
+  },
+  {
+   "pos": 8,
+   "equipo": "Ahorramas Vallecas R.U. Rojo",
+   "j": 5,
+   "g": 1,
+   "e": 0,
+   "p": 4,
+   "tf": 133,
+   "tc": 163,
+   "dt": -30,
+   "bo": 2,
+   "bd": 0,
+   "puntos": 6,
+   "nuestro": false
+  },
+  {
+   "pos": 9,
+   "equipo": "Osos del Pardo B",
+   "j": 5,
+   "g": 0,
+   "e": 0,
+   "p": 5,
+   "tf": 29,
+   "tc": 466,
+   "dt": -437,
+   "bo": 0,
+   "bd": 0,
+   "puntos": 0,
+   "nuestro": false
+  }
+ ],
+ "partidos": [
+  {
+   "jornada": 1,
+   "fecha": "2026-10-03",
+   "hora": "16:00",
+   "local": "MAD Boadilla - Rugby Alcorcón",
+   "visitante": "Ahorramas Vallecas R.U. Rojo",
+   "campo": "Complejo Municipal de Boadilla del Monte",
+   "resultado": [
+    40,
+    10
+   ],
+   "descanso": false,
+   "en_casa": true
+  },
+  {
+   "jornada": 2,
+   "fecha": "2026-10-18",
+   "hora": "12:00",
+   "local": "Rugby Alcalá Rojo",
+   "visitante": "MAD Boadilla - Rugby Alcorcón",
+   "campo": "Campo Alcalá (Luisón Abad)",
+   "resultado": [
+    29,
+    14
+   ],
+   "descanso": false,
+   "en_casa": false
+  },
+  {
+   "jornada": 3,
+   "fecha": "2026-10-25",
+   "hora": null,
+   "local": "MAD Boadilla - Rugby Alcorcón",
+   "visitante": "Descanso",
+   "campo": "",
+   "resultado": null,
+   "descanso": true,
+   "en_casa": true
+  },
+  {
+   "jornada": 4,
+   "fecha": "2026-11-08",
+   "hora": "11:00",
+   "local": "Real Canoe N.C.",
+   "visitante": "MAD Boadilla - Rugby Alcorcón",
+   "campo": "Campo de las Leonas Ensanche de Vallecas",
+   "resultado": [
+    17,
+    11
+   ],
+   "descanso": false,
+   "en_casa": false
+  },
+  {
+   "jornada": 5,
+   "fecha": "2026-11-22",
+   "hora": "15:00",
+   "local": "MAD Boadilla - Rugby Alcorcón",
+   "visitante": "CAU Madrid",
+   "campo": "Complejo Municipal de Boadilla del Monte",
+   "resultado": [
+    8,
+    57
+   ],
+   "descanso": false,
+   "en_casa": true
+  },
+  {
+   "jornada": 6,
+   "fecha": "2026-11-28",
+   "hora": "15:00",
+   "local": "MAD Boadilla - Rugby Alcorcón",
+   "visitante": "Quijote - Gorilas",
+   "campo": "Complejo Municipal de Boadilla del Monte",
+   "resultado": [
+    22,
+    43
+   ],
+   "descanso": false,
+   "en_casa": true
+  },
+  {
+   "jornada": 7,
+   "fecha": "2026-12-13",
+   "hora": null,
+   "local": "Complutense Cisneros Sixto",
+   "visitante": "MAD Boadilla - Rugby Alcorcón",
+   "campo": "",
+   "resultado": null,
+   "descanso": false,
+   "en_casa": false
+  },
+  {
+   "jornada": 8,
+   "fecha": "2026-12-20",
+   "hora": null,
+   "local": "Osos del Pardo B",
+   "visitante": "MAD Boadilla - Rugby Alcorcón",
+   "campo": "",
+   "resultado": null,
+   "descanso": false,
+   "en_casa": false
+  },
+  {
+   "jornada": 9,
+   "fecha": "2027-01-17",
+   "hora": null,
+   "local": "Silicius Alcobendas C",
+   "visitante": "MAD Boadilla - Rugby Alcorcón",
+   "campo": "",
+   "resultado": null,
+   "descanso": false,
+   "en_casa": false
+  }
+ ],
+ "proximo": {
+  "jornada": 7,
+  "fecha": "2026-12-13",
+  "hora": null,
+  "local": "Complutense Cisneros Sixto",
+  "visitante": "MAD Boadilla - Rugby Alcorcón",
+  "campo": "",
+  "resultado": null,
+  "descanso": false,
+  "en_casa": false
+ },
+ "ultimo": {
+  "jornada": 6,
+  "fecha": "2026-11-28",
+  "hora": "15:00",
+  "local": "MAD Boadilla - Rugby Alcorcón",
+  "visitante": "Quijote - Gorilas",
+  "campo": "Complejo Municipal de Boadilla del Monte",
+  "resultado": [
+   22,
+   43
+  ],
+  "descanso": false,
+  "en_casa": true
+ }
+}
